@@ -10,6 +10,8 @@
 
 [![Team Matrix](https://img.shields.io/badge/👥%20Team%20%26%20Depts-Release%20Matrix-BF5AF2?style=flat-square)](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/TEAM_ECOSYSTEM_AND_RELEASES.md)
 [![Device Audit](https://img.shields.io/badge/🔐%20Device%20Access-Audit%20Log-30D158?style=flat-square)](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/DEVICE_ACCESS_LOG.md)
+[![Weekly Digest](https://img.shields.io/badge/📊%20Weekly%20Digest-Monday%2009%3A00%20IST-8B5CF6?style=flat-square)](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/WEEKLY_ENGINEERING_REPORT.md)
+[![LV Integrity](https://img.shields.io/badge/🔬%20LV%20Source--Only-47%2F47%20(100%25)-2EA043?style=flat-square)](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/LVPROJ_INTEGRITY_REPORT.md)
 [![Organization](https://img.shields.io/badge/🏢%20Systems-Paltro%20Test%20%26%20Measurement-1F2937?style=flat-square)](https://www.paltro.com)
 
 <p align="center">
@@ -30,6 +32,8 @@
 | **🔄 LabVIEW OTA Updater** | [releases/version.json](https://paltro-sd01.github.io/releases/version.json) | Public HTTPS manifests (`releases/<RIG>.json`) + `swap_update.bat` self-updater |
 | **🚨 7-Day Push Activity Monitor** | [PUSH_ACTIVITY_MONITOR.md](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/PUSH_ACTIVITY_MONITOR.md) | Daily inactivity check with `ntfy.sh` push, GitHub Issue & desktop alerts |
 | **🔐 Device Access Audit Log** | [DEVICE_ACCESS_LOG.md](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/DEVICE_ACCESS_LOG.md) | Automated device sync verification across workstations & mobile phones |
+| **📊 Weekly Executive Digest** | [WEEKLY_ENGINEERING_REPORT.md](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/WEEKLY_ENGINEERING_REPORT.md) | Automated Monday 09:00 IST commit velocity, WIP radar & SW↔FW alignment |
+| **🔬 LabVIEW `.lvproj` Integrity Audit** | [LVPROJ_INTEGRITY_REPORT.md](https://github.com/Paltro-SD01/paltro-sd01.github.io/blob/main/LVPROJ_INTEGRITY_REPORT.md) | Read-only static audit (`47/47` Source-Only), reference & duplicate VI checks |
 
 ---
 
@@ -84,11 +88,11 @@
 
 ### 🛡️ Engineering & Version Control Standards
 
-- **Isolated Single-WO Commits:** Automated PowerShell workflows stage and rebuild changelogs strictly for the active Work Order folder (`git commit --only`), preventing cross-WO accidents on multi-engineer rigs.
+- **1-Click QA Release Certificates & Isolated Single-WO Commits:** Automated PowerShell workflows stage and rebuild changelogs strictly for the active Work Order folder (`git commit --only`), preventing cross-WO accidents on multi-engineer rigs.
 - **Conventional Commits & `.githooks` Guardrails:** Pre-commit & commit-msg hooks enforce `<type>(WO <id>): [STATUS] <summary>`, block `>45 MB` binaries / `.tdms` / `.lvlps` temp junk, and warn on multi-WO staging.
 - **Graphical LabVIEW Diff & Source-Only Compliance:** Configured with NI `LVCompare.exe` / `LVMerge.exe` and `NI.LV.All.SourceOnly = true` across all 47 `.lvproj` files.
 - **Cloud CI & Tag Releases:** GitHub Actions automatically rebuild Root `CHANGELOG.md`, `README.md` status tables/badges, IST `WO */CHANGELOG.md` logs, and publish GitHub Releases on `WO*` / `v*` tags.
-- **Cross-Department & Push Monitoring:** Tracks Software ↔ Firmware (`[FW:...]`) release compatibility and monitors all 6 repos daily with a 7-day push inactivity alert.
+- **Cross-Department & Push Monitoring:** Tracks Software ↔ Firmware (`[FW:...]`) release compatibility and monitors all 6 repos daily with a 7-day push inactivity + local WIP radar, Windows tray auto-start, and non-blocking WO lock collision guardrails.
 
 ---
 
